@@ -12,3 +12,6 @@ USER DEVICES
 MiniWebRadio of https://github.com/clear-sky
 
 ***
+![image](https://github.com/schreibfaul1/ESP32-MiniWebRadio/assets/26044260/658e2d71-8b8f-4935-80fb-bdbaed40408c)
+
+MiniWebRadio of https://github.com/FranZatGIT
