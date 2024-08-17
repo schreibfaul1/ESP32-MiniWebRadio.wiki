@@ -14,4 +14,6 @@ MiniWebRadio of https://github.com/clear-sky
 ***
 ![image](https://github.com/schreibfaul1/ESP32-MiniWebRadio/assets/26044260/658e2d71-8b8f-4935-80fb-bdbaed40408c)
 
+![image](https://github.com/user-attachments/assets/9c9308b3-ab51-4cef-97e0-9cafd5ca5536)
+
 MiniWebRadio of https://github.com/FranZatGIT
