@@ -17,3 +17,6 @@ MiniWebRadio of https://github.com/clear-sky
 ![image](https://github.com/user-attachments/assets/9c9308b3-ab51-4cef-97e0-9cafd5ca5536)
 
 MiniWebRadio of https://github.com/FranZatGIT
+***
+![MWR](https://github.com/user-attachments/assets/cb80253d-f601-4271-99b5-727d497b14da)
+MiniWebRadio by Mark from Nevada 
