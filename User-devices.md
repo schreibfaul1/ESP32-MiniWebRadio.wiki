@@ -20,3 +20,6 @@ MiniWebRadio of https://github.com/FranZatGIT
 ***
 ![MWR](https://github.com/user-attachments/assets/cb80253d-f601-4271-99b5-727d497b14da)
 MiniWebRadio by Mark from Nevada 
+***
+![image](https://github.com/user-attachments/assets/f368d500-914f-4c73-9921-3e0ba9d0c1fa)
+MiniWebRadio of https://github.com/skassel2024
