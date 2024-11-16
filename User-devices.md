@@ -23,3 +23,6 @@ MiniWebRadio by Mark from Nevada
 ***
 ![image](https://github.com/user-attachments/assets/f368d500-914f-4c73-9921-3e0ba9d0c1fa)
 MiniWebRadio of https://github.com/skassel2024
+***
+![image](https://github.com/user-attachments/assets/0bb11bf3-3c09-4b85-978f-44a2f0fcc6dd)
+MiniWebRadio of [valera39](https://github.com/valera39)
