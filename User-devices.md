@@ -26,3 +26,7 @@ MiniWebRadio of https://github.com/skassel2024
 ***
 ![image](https://github.com/user-attachments/assets/0bb11bf3-3c09-4b85-978f-44a2f0fcc6dd)
 MiniWebRadio of [valera39](https://github.com/valera39)
+***
+![image](https://github.com/user-attachments/assets/e44e1a35-5c14-41f2-8aab-5de46c5445e6)
+[Arne65](https://github.com/Arne65) has developed its own circuit board https://oshwlab.com/kubel/last-mini-web
+***
