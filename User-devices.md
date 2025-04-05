@@ -30,3 +30,19 @@ MiniWebRadio of [valera39](https://github.com/valera39)
 ![image](https://github.com/user-attachments/assets/e44e1a35-5c14-41f2-8aab-5de46c5445e6)
 [Arne65](https://github.com/Arne65) has developed its own circuit board https://oshwlab.com/kubel/last-mini-web
 ***
+[skassel2024](https://github.com/skassel2024) built a radio with the [Waveshare ESP32-S3-Touch-LCD-7inch](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-7) display.
+![skassel](https://github.com/user-attachments/assets/be30d69a-703a-4643-89a4-bffa233cc674)
+For this he printed a installation attachment and a housing. 
+[3D_printer_files.zip](https://github.com/user-attachments/files/19615760/3D_printer_files.zip)
+Here are the work that is also required:
+The red -marked conductor tracks must be interrupted (with a fine scalpel).
+The green marked pins are the connections for the DAC PCM5102MK 2.0
+![Back](https://github.com/user-attachments/assets/3cba5403-dd48-4fbb-b46d-3b2c7225025c)
+Then another connector is glued to the I2C connector.
+Made in the picture below the green -marked connections.
+Then reolved the bridge in the green area from 3V3 to 5V.
+I2C VCC and I2C GND placed on the additional connector (also marked green).
+![I2C](https://github.com/user-attachments/assets/8f1e84fa-92f5-48ce-8f2e-788478a8b929)
+A battery would have space in the stand, but maybe I will do that later. A test with a 5000mAh power bank (at Lidl for almost 7 EUR) resulted in a term of approx. 4 hours.
+With my board, the ribbon cable to the display is shielded, which is apparently not the case with all versions, with the shield has an indefinable connection to GND. On the back of the board, the shield partially touches the sheet on the back of the display, which has led to the strangest error messages for me. Insulation of the shielding against the sheet, or a permanent mass connection of the sheet metal to GND of the board has remedied this and the radio now runs stable.
+
