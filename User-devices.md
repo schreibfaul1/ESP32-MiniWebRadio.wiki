@@ -45,4 +45,13 @@ I2C VCC and I2C GND placed on the additional connector (also marked green).
 ![I2C](https://github.com/user-attachments/assets/8f1e84fa-92f5-48ce-8f2e-788478a8b929)
 A battery would have space in the stand, but maybe I will do that later. A test with a 5000mAh power bank (at Lidl for almost 7 EUR) resulted in a term of approx. 4 hours.
 With my board, the ribbon cable to the display is shielded, which is apparently not the case with all versions, with the shield has an indefinable connection to GND. On the back of the board, the shield partially touches the sheet on the back of the display, which has led to the strangest error messages for me. Insulation of the shielding against the sheet, or a permanent mass connection of the sheet metal to GND of the board has remedied this and the radio now runs stable.
+***
+[Arne65](https://github.com/Arne65)
+has developed an audio board for the Waveshare ESP32-S3 7" display. It contains 2x MAX98357A for the operation of two loudspeakers.
+![image](https://github.com/user-attachments/assets/5469b8bb-ddd2-482d-b5d3-681019c9ae1b)
+![image](https://github.com/user-attachments/assets/c3944f8d-3d68-4c1b-a1e1-7472f5111438)
+You can find the project at:
+https://oshwlab.com/kubel/audio-display-waveshare
+or here:
+https://easyeda.com/editor#project_id=98c890d47cb84ad787b6995b157c5ce4
 
