@@ -55,3 +55,9 @@ https://oshwlab.com/kubel/audio-display-waveshare
 or here:
 https://easyeda.com/editor#project_id=98c890d47cb84ad787b6995b157c5ce4
 
+***
+[bg8cg](https://github.com/bg8cg)
+has built an extremely professional and flat radio.
+![mwr](https://github.com/user-attachments/assets/a895294d-e8f7-448e-b124-90eae7f01e8f)
+Details and a description (incl. schematic and video) can be found here:
+https://github.com/schreibfaul1/ESP32-MiniWebRadio/issues/686
