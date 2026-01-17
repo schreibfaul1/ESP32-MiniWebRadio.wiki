@@ -61,3 +61,14 @@ has built an extremely professional and flat radio.
 ![mwr](https://github.com/user-attachments/assets/a895294d-e8f7-448e-b124-90eae7f01e8f)
 Details and a description (incl. schematic and video) can be found here:
 https://github.com/schreibfaul1/ESP32-MiniWebRadio/issues/686
+***
+[skassel2024](https://github.com/skassel2024) has installed the MWR in a SquezzeBox.
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/eb4e82c0-218e-40a7-9ed2-eb87963dc769" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/a2e83d03-09f3-46ca-993c-da589fa45451" />
+<br>
+Details can be found here:
+https://github.com/schreibfaul1/ESP32-MiniWebRadio/issues/765
+***
+
+
+
