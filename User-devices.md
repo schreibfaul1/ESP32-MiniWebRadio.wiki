@@ -70,5 +70,10 @@ Details can be found here:
 https://github.com/schreibfaul1/ESP32-MiniWebRadio/issues/765
 ***
 
+<img width="800" height="600" alt="1" src="https://github.com/user-attachments/assets/bcfc2a59-5c00-4751-bda6-9306cc97563a" />
 
+<img width="800" height="557" alt="2" src="https://github.com/user-attachments/assets/a0396385-2a6d-44b3-8cfc-d8740d538b80" />
 
+<img width="800" height="600" alt="3" src="https://github.com/user-attachments/assets/b4daa63a-3ae1-4ec6-b81a-f7df0091037b" />
+
+MWR from [@macden](https://github.com/macden2012)
